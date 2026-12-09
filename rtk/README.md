@@ -5,7 +5,7 @@ https://github.com/rtk-ai/rtk
 https://github.com/rtk-ai/rtk/releases
 
 ## Current Version
-https://github.com/rtk-ai/rtk/releases/tag/v1.2.0
+https://github.com/rtk-ai/rtk/releases/tag/v1.3.0
 
 ## Install
 
