@@ -1,4 +1,7 @@
 # RTK AI
+
+> **Note:** if you use the GSK, do not follow this manual installation. The GSK automates it: run `gsk rtk_install` (Windows, Linux and WSL), and the GSK keeps the version up to date (`gsk rtk_update`). This repository is meant only for those who do not have the GSK.
+
 https://github.com/rtk-ai/rtk
 
 ## Releases
